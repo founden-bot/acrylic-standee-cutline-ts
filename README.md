@@ -1,5 +1,8 @@
 # acrylic-standee-cutline-ts
 
+**English** | [日本語](README.ja.md) | [繁體中文](README.zh-TW.md)
+
+
 Pure TypeScript browser-side print-prep geometry engine for **UV-printed acrylic standees and keychains** (Vograce, pixivFACTORY, Acryl, Redprinting, Wooacry):
 
 - **Exact O(W*H) 2D Euclidean Distance Transform:** Felzenszwalb & Huttenlocher squared distance transform on alpha masks in pure TypeScript (no OpenCV or server backend).
